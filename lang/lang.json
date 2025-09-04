@@ -1,0 +1,12 @@
+{
+    "davet": {
+        "description": {
+            "tr": "Botun sunucuya davet linki",
+            "en": "Invite the bot to your server."
+        },
+        "embed_title": {
+            "tr": "Botu sunucunuza davet edin",
+            "en": "Invite the bot to your server."
+        }
+    }
+}

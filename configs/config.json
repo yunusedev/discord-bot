@@ -1,0 +1,8 @@
+{
+    "name": "bot_name",
+    "token": "token",
+    "builder": "creator",
+    "id": "bot_id",
+    "color": "embed color (#ffffff)",
+    "mongo": "my_mongo"
+}
